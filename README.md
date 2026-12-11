@@ -1,15 +1,19 @@
 # Agustina Fassetta
 
-Desarrollo APIs en Python y trabajo con SQL. Cuando reviso una corrección, me gusta poder volver al registro que originó el problema y escribir una prueba que reproduzca la falla.
+Desarrollo APIs en Python y trabajo con SQL. Armé estos proyectos para practicar lo que fui aprendiendo en los cursos de Python, bases de datos y análisis de datos de Platzi.
 
-## Proyectos de portfolio
+## Proyectos
 
-Cada repositorio incluye los datos de ejemplo, las instrucciones para ejecutar el proyecto y las pruebas que comprueban sus resultados.
+### [Cuadre](https://github.com/agufassettag/cuadre)
 
-**Umbral** compara dos versiones de una métrica en DuckDB antes de publicar un cambio de SQL. En la demo, la tasa de activación baja apenas 1,54 puntos en el total, pero cae del 60 % al 30 % en Android. El informe permite seguir una cuenta afectada hasta el evento que dejó de contarse. [Ver Umbral y su arquitectura](https://github.com/agufassettag/umbral)
+Quise entender cómo se concilia una venta con lo que después liquida el procesador de pagos. En el ejemplo, una venta de $95.750 aparece liquidada por $92.750. Armé una API en Python y usé SQLite para guardar tanto la liquidación original como su corrección. Así puedo volver a esa venta y ver de dónde salió la diferencia de $3.000.
 
-**Cuadre** concilia ventas y liquidaciones con Python y SQLite. Podés seguir una diferencia de 3.000 pesos desde el movimiento original hasta su corrección. Una prueba intenta aplicar el mismo lote desde seis hilos a la vez y comprueba que quede registrado una sola vez. [Ver Cuadre y probar la conciliación](https://github.com/agufassettag/cuadre)
+### [Umbral](https://github.com/agufassettag/umbral)
 
-**Andén** reconstruye el pronóstico diario de viajes en bicicleta en Washington D. C. con datos públicos. Una prueba corta el histórico en una fecha y comprueba que el pronóstico de ese día coincida con el del recorrido completo. El tablero también muestra los meses en los que repetir el valor de la semana anterior dio mejor resultado. [Ver Andén y explorar los pronósticos](https://github.com/agufassettag/anden)
+Con Umbral quería averiguar cuánto podía cambiar una métrica al modificar una consulta SQL. Usé Python y DuckDB para comparar dos versiones sobre los mismos datos. En el caso que preparé, la tasa de activación general apenas baja, pero en Android cae del 60 % al 30 %. Seguí la pista hasta un evento que una versión anterior de la app registraba con otro nombre.
 
-[Experiencia y formación en LinkedIn](https://www.linkedin.com/in/agustina-fassetta-594563278/)
+### [Andén](https://github.com/agufassettag/anden)
+
+Para practicar pronósticos, tomé los datos públicos de bicicletas compartidas de Washington D. C. y escribí un modelo en Python para estimar los viajes del día siguiente. Para ver si valía la pena usarlo, probé también qué pasaba si repetía la cantidad de viajes del mismo día de la semana anterior. En agosto esa cuenta le ganó al modelo. Por eso dejé la comparación por mes en el tablero.
+
+[Mi experiencia y formación en LinkedIn](https://www.linkedin.com/in/agustina-fassetta-594563278/)
