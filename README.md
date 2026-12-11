@@ -4,7 +4,7 @@ Desarrollo APIs en Python y trabajo con SQL. Cuando reviso una corrección, me g
 
 ## Proyectos de portfolio
 
-Las primeras versiones locales son de noviembre de 2026. Cada repositorio incluye los datos de ejemplo, las instrucciones para ejecutar el proyecto y las pruebas que comprueban sus resultados.
+Cada repositorio incluye los datos de ejemplo, las instrucciones para ejecutar el proyecto y las pruebas que comprueban sus resultados.
 
 **Umbral** compara dos versiones de una métrica en DuckDB antes de publicar un cambio de SQL. En la demo, la tasa de activación baja apenas 1,54 puntos en el total, pero cae del 60 % al 30 % en Android. El informe permite seguir una cuenta afectada hasta el evento que dejó de contarse. [Ver Umbral y su arquitectura](https://github.com/agufassettag/umbral)
 
